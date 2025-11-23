@@ -40,7 +40,7 @@ fun Content(
     var isLoading by remember { mutableStateOf(false) }
     val coroutineScope = rememberCoroutineScope()
     val generativeModel = Firebase.ai(backend = GenerativeBackend.googleAI())
-        .generativeModel("gemini-1.5-flash")
+        .generativeModel("gemini-2.5-flash")
 
     Column(
         modifier = modifier
@@ -87,16 +87,9 @@ fun Content(
         if (isLoading) {
             CircularProgressIndicator()
         } else if (result.isNotBlank()) {
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                colors = CardDefaults.cardColors(
-                    containerColor = MaterialTheme.colorScheme.primary
-                )
-            ) {
-                Box(modifier = Modifier.padding(16.dp)) {
-                    RichText(color = MaterialTheme.colorScheme.onPrimary) {
-                        Markdown(result)
-                    }
+            Box(modifier = Modifier.fillMaxWidth()) {
+                RichText {
+                    Markdown(result)
                 }
             }
         }
