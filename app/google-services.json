@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070072834462",
+    "project_id": "gdg-fest-ae69d",
+    "storage_bucket": "gdg-fest-ae69d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070072834462:android:271992db2749895c784e8f",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-eLDSOeAJPMLnytQEEtZbG3iYGKTU-ik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
