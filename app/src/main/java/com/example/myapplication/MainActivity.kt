@@ -39,7 +39,7 @@ class MainActivity : ComponentActivity() {
             MyApplicationTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Content(
-                        name = "Firebase Generative AI",
+                        name = "Android",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
